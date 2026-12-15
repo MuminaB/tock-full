@@ -64,7 +64,7 @@
         <commons-codec>1.17.1</commons-codec>
         <commons-lang>3.17.0</commons-lang>
         <commonmark>0.23.0</commonmark>
-        <json>20240303</json>
+        <json>20260719</json>
         <httpclient>4.5.14</httpclient>
         <simmetrics>4.1.1</simmetrics>
         <batik>1.12</batik>
