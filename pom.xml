@@ -42,7 +42,7 @@
         <kodein>4.1.0</kodein>
         <kmongo>5.1.0</kmongo>
         <jackson>2.17.2</jackson>
-        <jackson-databind>2.17.2</jackson-databind>
+        <jackson-databind>2.18.11</jackson-databind>
         <jackson-module>2.17.2</jackson-module>
         <jackson-module-loader>0.4.0</jackson-module-loader>
         <jackson-data>0.4.0</jackson-data>
