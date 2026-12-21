@@ -44,7 +44,7 @@
     "ngx-echarts": "^16.2.0",
     "ngx-infinite-scroll": "^17.0.1",
     "ngx-moment": "^6.0.2",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "rehype-format": "^5.0.1",
     "rehype-parse": "^9.0.1",
     "rehype-raw": "^7.0.0",
